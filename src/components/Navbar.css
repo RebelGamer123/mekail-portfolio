@@ -1,29 +1,99 @@
 .navbar {
   position: fixed;
-  top: 0; width: 100%;
-  display: flex; justify-content: space-between;
+  top: 0;
+  width: 100%;
+  display: grid; /* Grid use kar rahe hain perfect centering ke liye */
+  grid-template-columns: 1fr auto 1fr; /* 3 barabar hisse: Logo | Links | Button */
   align-items: center;
-  padding: 20px 10%;
-  background: rgba(5, 5, 5, 0.8);
-  backdrop-filter: blur(10px);
+  padding: 20px 8%;
+  background: rgba(5, 5, 5, 0.85); /* Glassmorphism effect */
+  backdrop-filter: blur(15px);
   z-index: 1000;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
 }
 
-.logo { font-size: 1.5rem; font-weight: 800; color: white; }
-.logo span { color: var(--accent-color); }
+/* Logo Section - Left Aligned */
+.logo {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: white;
+  text-align: left;
+}
 
-.nav-links { display: flex; list-style: none; gap: 30px; }
-.nav-links a { color: white; text-decoration: none; font-size: 0.9rem; }
-.nav-links a:hover { color: var(--accent-color); }
+.logo span {
+  color: #ccff00;
+}
+
+/* Nav Links - PERFECTLY CENTERED */
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 40px; /* PC par links ke darmiyan gaps */
+}
+
+.nav-links li a {
+  color: #a1a1a1;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: 0.3s ease;
+  letter-spacing: 1px;
+}
+
+.nav-links li a:hover {
+  color: #ccff00;
+}
+
+/* Right Side Button - Right Aligned */
+.nav-btn-container {
+  display: flex;
+  justify-content: flex-end;
+}
 
 .nav-btn {
-  border: 1px solid var(--accent-color);
-  color: var(--accent-color);
-  padding: 8px 20px;
+  border: 1px solid #ccff00;
+  color: #ccff00;
+  padding: 10px 24px;
   border-radius: 50px;
   text-decoration: none;
-  font-size: 0.9rem;
+  font-size: 0.85rem;
+  font-weight: 700;
   transition: 0.3s;
 }
 
-.nav-btn:hover { background: var(--accent-color); color: black; }
+.nav-btn:hover {
+  background: #ccff00;
+  color: black;
+  box-shadow: 0 0 20px rgba(204, 255, 0, 0.3);
+}
+
+/* --- RESPONSIVE SETTINGS (Mobile & Tablet) --- */
+
+@media (max-width: 992px) {
+  .nav-links {
+    gap: 20px; /* Tablet par thora gap kam */
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    display: flex; /* Mobile par flex behtar hai */
+    justify-content: space-between;
+    padding: 15px 5%;
+  }
+
+  /* Mobile par links ko chupa dete hain ya chota karte hain */
+  /* Agar aapne Hamburger menu nahi banaya toh links ka gap kam rakhein */
+  .nav-links {
+    gap: 15px;
+  }
+
+  .nav-links li a {
+    font-size: 0.8rem;
+  }
+
+  .nav-btn {
+    padding: 8px 15px;
+    font-size: 0.75rem;
+  }
+}
