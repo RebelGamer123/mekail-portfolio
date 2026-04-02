@@ -1,0 +1,66 @@
+.contact-sec {
+  padding: 100px 10%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #050505;
+}
+
+.contact-box {
+  width: 100%;
+  max-width: 600px; 
+  text-align: center;
+}
+
+.contact-box h5 {
+  color: #ccff00;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.contact-box h2 {
+  font-size: 3.5rem;
+  margin-bottom: 15px;
+  font-weight: 800;
+}
+
+.contact-box h2 span {
+  color: #ccff00;
+}
+
+.contact-box p {
+  color: #a1a1a1;
+  margin-bottom: 40px;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column; 
+  gap: 20px; 
+}
+.contact-form input, 
+.contact-form textarea {
+  width: 100%;
+  padding: 18px;
+  background: #111;
+  border: 1px solid #222;
+  color: white;
+  border-radius: 12px;
+  font-size: 1rem;
+  outline: none;
+  transition: 0.3s;
+}
+
+.contact-form input:focus, 
+.contact-form textarea:focus {
+  border-color: #ccff00;
+  box-shadow: 0 0 10px rgba(204, 255, 0, 0.1);
+}
+
+/* Button Full Width or Centered */
+.contact-form .main-btn {
+  margin-top: 10px;
+  width: 100%;
+  cursor: pointer;
+}

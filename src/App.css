@@ -1,0 +1,14 @@
+.footer {
+  padding: 40px 0;
+  text-align: center;
+  background: #050505;
+  border-top: 1px solid #111;
+  color: #555;
+  font-size: 0.9rem;
+}
+
+/* Ensure sections don't overlap */
+section {
+  position: relative;
+  overflow: hidden;
+}

@@ -1,0 +1,60 @@
+.home-sec {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 0 10%;
+}
+
+.badge {
+  color: var(--accent-color);
+  border: 1px solid var(--accent-color);
+  padding: 5px 15px;
+  border-radius: 50px;
+  font-size: 12px;
+  margin-bottom: 20px;
+}
+
+.home-sec h1 {
+  font-size: 5rem;
+  font-weight: 800;
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.home-sec h1 span {
+  color: transparent;
+  -webkit-text-stroke: 1px var(--accent-color);
+}
+
+.home-sec p {
+  color: var(--text-gray);
+  max-width: 600px;
+  margin-bottom: 30px;
+}
+
+/* Moving Green Strip */
+.marquee {
+  background: var(--accent-color);
+  color: black;
+  padding: 20px 0;
+  width: 100vw;
+  overflow: hidden;
+  position: absolute;
+  bottom: 50px;
+}
+
+.marquee-content {
+  display: flex;
+  white-space: nowrap;
+  animation: scroll 30s linear infinite;
+  font-weight: 900;
+  font-size: 1.2rem;
+}
+
+@keyframes scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}

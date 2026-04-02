@@ -1,0 +1,39 @@
+.about-sec {
+  padding: 100px 10%;
+  min-height: 100vh;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.about-text h5 { color: var(--accent-color); margin-bottom: 10px; }
+.about-text h2 { font-size: 3rem; margin-bottom: 20px; }
+
+.skills-container { margin-top: 30px; }
+
+.skill-box { margin-bottom: 25px; }
+
+.skill-info {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+.progress-bar {
+  background: #1a1a1a;
+  height: 8px;
+  border-radius: 10px;
+  width: 100%;
+}
+
+.progress-fill {
+  background: var(--accent-color);
+  height: 100%;
+  border-radius: 10px;
+  box-shadow: 0 0 15px var(--accent-color);
+}
